@@ -1,0 +1,7 @@
+{
+  "name": "GeminiFit Voice Coach",
+  "description": "An intelligent fitness companion powered by Gemini. Features real-time adaptive coaching, workout tracking, and dynamic voice synthesis.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
